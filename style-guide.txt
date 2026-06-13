@@ -1,0 +1,143 @@
+┌─────────────────────────────────────┐
+│        PRIMARY BRAND COLORS         │
+├─────────────────────────────────────┤
+│ Primary Blue     → #1E9BD7         │
+│ Deep Blue        → #0F6CCB         │
+│ Dark Navy        → #0D1B3E         │
+│ Accent Orange    → #F4A62A         │
+│ Dark Text        → #222222         │
+└─────────────────────────────────────┘
+┌─────────────────────────────────────┐
+│         SUPPORT COLORS              │
+├─────────────────────────────────────┤
+│ Light Blue BG   → #EAF7FD          │
+│ Sky Blue        → #57C6F2          │
+│ Soft Orange     → #FFD28A          │
+│ White           → #FFFFFF          │
+│ Light Gray BG   → #F8FAFC          │
+│ Border Gray     → #E5E7EB          │
+│ Paragraph Gray  → #64748B          │
+└─────────────────────────────────────┘
+┌─────────────────────────────────────┐
+│          BUTTON SYSTEM              │
+├─────────────────────────────────────┤
+│ Primary Button                     │
+│ BG      → #1E9BD7                  │
+│ Text    → #FFFFFF                  │
+│ Hover   → #0F6CCB                  │
+│ Radius  → 12px                     │
+│                                     │
+│ Secondary Button                   │
+│ BG      → #F4A62A                  │
+│ Text    → #FFFFFF                  │
+│ Hover   → #D98A0F                  │
+└─────────────────────────────────────┘
+┌─────────────────────────────────────┐
+│         TYPOGRAPHY SYSTEM           │
+├─────────────────────────────────────┤
+│ Heading Font  → Poppins            │
+│ Body Font     → Inter              │
+│ H1            → 56px               │
+│ H2            → 42px               │
+│ H3            → 28px               │
+│ Body          → 16–18px            │
+└─────────────────────────────────────┘
+┌─────────────────────────────────────┐
+│           COLOR RATIO               │
+├─────────────────────────────────────┤
+│ White / Light BG → 60%             │
+│ Blue Family      → 25%             │
+│ Dark Text        → 10%             │
+│ Orange Accent    → 5%              │
+└─────────────────────────────────────┘
+┌─────────────────────────────────────┐
+│          SECTION COLORS             │
+├─────────────────────────────────────┤
+│ Hero BG        → #EAF7FD           │
+│ Cards          → #FFFFFF           │
+│ Footer         → #0D1B3E           │
+│ CTA Sections   → Blue Gradient     │
+│ Alternate BG   → #F8FAFC           │
+└─────────────────────────────────────┘
+
+
+<------typography------->
+┌──────────────────────────────────────────┐
+│           TYPOGRAPHY SYSTEM              │
+├──────────────────────────────────────────┤
+│ Heading Font     → Poppins              |
+| Accent Heading      → Sora              │
+│ Body Font        → Inter                │
+│ Backup Font      → sans-serif           │
+│                                         │
+│ Google Fonts:                           │
+│ Poppins → 400 500 600 700              │
+│ Inter   → 400 500 600                  │
+└──────────────────────────────────────────┘
+┌──────────────────────────────────────────┐
+│             FONT WEIGHTS                │
+├──────────────────────────────────────────┤
+│ Hero Heading         → 700             │
+│ Section Headings     → 600             │
+│ Card Titles          → 600             │
+│ Navbar Links         → 500             │
+│ Button Text          → 500             │
+│ Paragraph Text       → 400             │
+│ Small Text           → 400             │
+└──────────────────────────────────────────┘
+┌──────────────────────────────────────────┐
+│              FONT SIZES                 │
+├──────────────────────────────────────────┤
+│ Hero H1             → 56px             │
+│ Hero Subtitle       → 20px             │
+│ Section H2          → 42px             │
+│ Section H3          → 30px             │
+│ Card Title          → 22px             │
+│ Body Text           → 16px             │
+│ Small Text          → 14px             │
+│ Button Text         → 16px             │
+│ Footer Text         → 14px             │
+└──────────────────────────────────────────┘
+┌──────────────────────────────────────────┐
+│             LINE HEIGHTS                │
+├──────────────────────────────────────────┤
+│ Hero Heading         → 1.2             │
+│ Section Heading      → 1.3             │
+│ Paragraph            → 1.6             │
+│ Cards                → 1.5             │
+│ Footer               → 1.6             │
+└──────────────────────────────────────────┘
+┌──────────────────────────────────────────┐
+│           TYPOGRAPHY RULES              │
+├──────────────────────────────────────────┤
+│ Max 2 Font Families                     │
+│ Avoid Thin Fonts                        │
+│ Avoid Full Uppercase Headings           │
+│ Use Bold For Important CTAs             │
+│ Maintain Consistent Spacing             │
+│ Prioritize Readability                  │
+└──────────────────────────────────────────┘
+┌──────────────────────────────────────────┐
+│            SORA USAGE RULES             │
+├──────────────────────────────────────────┤
+│ Hero Highlight Text    → YES           │
+│ Stats Numbers          → YES           │
+│ Badge Text             → YES           │
+│ CTA Titles             → YES           │
+│ Main Headings          → NO            │
+│ Paragraphs             → NO            │
+│ Forms                  → NO            │
+│ Navbar                 → NO            │
+└──────────────────────────────────────────┘
+┌──────────────────────────────────────────┐
+│           ANIMATION RULES               │
+├──────────────────────────────────────────┤
+│ Transition Speed → 0.3s                 │
+│ Hover Scale      → 1.03                 │
+│ Button Hover     → Yes                  │
+│ Card Hover       → Yes                  │
+│ Scroll Reveal    → Yes                  │
+│ Floating Shapes  → Limited              │
+│ Heavy Motion     → Max 2–3 Sections     │
+│ Loader Animation → Optional             │
+└──────────────────────────────────────────┘

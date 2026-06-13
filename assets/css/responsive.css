@@ -1,0 +1,817 @@
+/* =========================
+   GLOBAL RESPONSIVE LAYER
+========================= */
+
+:root {
+  --page-gutter: clamp(16px, 2vw, 32px);
+  --section-space: clamp(64px, 8vw, 120px);
+}
+
+html,
+body {
+  width: 100%;
+  overflow-x: clip;
+}
+
+body {
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+
+*,
+*::before,
+*::after {
+  min-width: 0;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+a,
+button {
+  overflow-wrap: anywhere;
+}
+
+.container {
+  width: min(calc(100% - (var(--page-gutter) * 2)), var(--container));
+}
+
+.section-padding {
+  padding-block: var(--section-space);
+}
+
+.hero,
+.trusted-section,
+.popular-courses,
+.why-section,
+.review-section,
+.final-cta,
+.faq-section,
+.courses-hero,
+.featured-programs,
+.career-programs-section,
+.why-incrafto,
+.course-hero,
+.placement-hero,
+.placement-trust,
+.career-programs,
+.career-journey,
+.success-stories,
+.placement-cta,
+.contact-hero,
+.contact-info-section,
+.contact-form-section,
+.corporate-hero,
+.mode-section,
+.workflow-section,
+.advantage-section,
+.success-section,
+.corporate-cta,
+.about-hero,
+.story-section,
+.mission-section,
+.impact-section,
+.mentor-section,
+.campus-hero,
+.campus-about,
+.container-benefits,
+.join-process {
+  padding-left: var(--page-gutter);
+  padding-right: var(--page-gutter);
+}
+
+:is(
+  .hero-left h1,
+  .courses-hero h1,
+  .course-hero h1,
+  .placement-hero h1,
+  .corporate-left h1,
+  .hero-content h1,
+  .about-left h1,
+  .campus-left h1,
+  .trusted-title,
+  .trusted-head h2,
+  .course-top h2,
+  .why-top h2,
+  .review-head h2,
+  .faq-top h2,
+  .section-heading h2,
+  .contact-form-box h2,
+  .trusted-head h2,
+  .mode-title-card h2,
+  .workflow-title h2,
+  .advantage-left h2,
+  .success-stats h2,
+  .success-stories .section-heading h2,
+  .cta-content h2,
+  .cta-left h2,
+  .hero-left h1,
+  .hero-content h1,
+  .corporate-left h1
+) {
+  text-wrap: balance;
+}
+
+:is(
+  .hero-left h1,
+  .courses-hero h1,
+  .course-hero h1,
+  .placement-hero h1,
+  .corporate-left h1,
+  .hero-content h1,
+  .about-left h1,
+  .campus-left h1
+) {
+  font-size: clamp(2.4rem, 5vw, 5.25rem);
+  line-height: 1.05;
+}
+
+:is(
+  .trusted-title,
+  .course-top h2,
+  .why-top h2,
+  .review-head h2,
+  .faq-top h2,
+  .section-heading h2,
+  .contact-form-box h2,
+  .trusted-head h2,
+  .mode-title-card h2,
+  .workflow-title h2,
+  .advantage-left h2,
+  .success-stats h2,
+  .success-stories .section-heading h2,
+  .cta-content h2,
+  .cta-left h2
+) {
+  font-size: clamp(2rem, 4vw, 4rem);
+  line-height: 1.1;
+}
+
+:is(
+  .hero-left p,
+  .courses-hero p,
+  .course-hero p,
+  .placement-hero p,
+  .corporate-left p,
+  .hero-content p,
+  .about-left p,
+  .campus-left p,
+  .trusted-desc,
+  .course-top p,
+  .why-top p,
+  .review-head p,
+  .faq-top p,
+  .section-heading p,
+  .trusted-head p,
+  .mode-title-card p,
+  .workflow-title p,
+  .advantage-left p,
+  .success-stats p,
+  .success-stories .section-heading p,
+  .cta-content p,
+  .cta-left p,
+  .contact-form-box p,
+  .contact-card p
+) {
+  font-size: clamp(1rem, 1.6vw, 1.1875rem);
+  line-height: 1.75;
+}
+
+.hero-container,
+.about-container,
+.campus-hero,
+.corporate-container,
+.trust-container,
+.placement-hero .container,
+.contact-wrapper,
+.success-top,
+.advantage-section {
+  width: min(calc(100% - (var(--page-gutter) * 2)), 1280px);
+  margin-inline: auto;
+}
+
+.hero-stats,
+.course-meta,
+.hero-btns,
+.cta-buttons,
+.corporate-btns,
+.course-tags,
+.mentor-tags,
+.socials,
+.footer-links,
+.footer-policy,
+.companies,
+.hero-features {
+  gap: clamp(12px, 2vw, 24px);
+}
+
+.hero-container,
+.about-container,
+.campus-hero,
+.corporate-container,
+.placement-hero .container,
+.contact-wrapper,
+.success-top,
+.advantage-section,
+.courses-hero,
+.course-hero {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.hero-btns,
+.cta-buttons,
+.corporate-btns,
+.hero-buttons,
+.hero-features,
+.hero-stats,
+.companies,
+.course-meta,
+.course-tags,
+.mentor-tags,
+.socials,
+.footer-policy {
+  flex-wrap: wrap;
+}
+
+.hero-btns > *,
+.cta-buttons > *,
+.corporate-btns > *,
+.hero-buttons > *,
+.hero-features > *,
+.hero-stats > *,
+.companies > *,
+.course-meta > *,
+.course-tags > *,
+.mentor-tags > *,
+.socials > *,
+.footer-policy > * {
+  min-width: 0;
+}
+
+.footer-bottom {
+  width: min(calc(100% - (var(--page-gutter) * 2)), 1280px);
+}
+
+.hero-image,
+.course-hero-image img,
+.hero-image-wrap img,
+.hero-right img,
+.campus-right img,
+.contact-hero img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.hero-right,
+.course-hero-image,
+.hero-image-wrap,
+.campus-right {
+  min-width: 0;
+}
+
+.hero-visual,
+.course-hero-image {
+  height: auto;
+}
+
+/* Tablet and below */
+@media (max-width: 1100px) {
+  .nav-wrapper {
+    width: min(calc(100% - (var(--page-gutter) * 2)), 1400px);
+    min-height: 80px;
+  }
+
+  .nav-links {
+    position: fixed;
+    left: var(--page-gutter);
+    right: var(--page-gutter);
+    top: 84px;
+    max-height: calc(100vh - 100px);
+    overflow-y: auto;
+    padding: 20px;
+  }
+
+  .nav-actions {
+    gap: 10px;
+  }
+
+  .mega-menu {
+    left: 0;
+    transform: none;
+    width: 100%;
+    padding: 18px;
+  }
+
+  .dropdown:hover .mega-menu,
+  .dropdown:focus-within .mega-menu,
+  .dropdown.is-open .mega-menu {
+    transform: none;
+  }
+
+  .sub-menu {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    min-width: 0;
+    box-shadow: none;
+    padding: 8px 0 0 12px;
+    display: none;
+  }
+
+  .sub-dropdown:hover .sub-menu {
+    display: block;
+  }
+
+  .nav-actions-mobile {
+    display: block;
+  }
+}
+
+@media (max-width: 992px) {
+  .hero,
+  .courses-hero,
+  .course-hero,
+  .placement-hero,
+  .corporate-hero,
+  .contact-hero,
+  .about-hero,
+  .campus-hero {
+    min-height: auto;
+    padding-top: 120px;
+    padding-bottom: 80px;
+  }
+
+  .trusted-section,
+  .popular-courses,
+  .why-section,
+  .review-section,
+  .final-cta,
+  .faq-section,
+  .featured-programs,
+  .career-programs-section,
+  .why-incrafto,
+  .placement-trust,
+  .career-programs,
+  .career-journey,
+  .success-stories,
+  .placement-cta,
+  .contact-info-section,
+  .contact-form-section,
+  .mode-section,
+  .workflow-section,
+  .advantage-section,
+  .success-section,
+  .corporate-cta,
+  .story-section,
+  .mission-section,
+  .impact-section,
+  .mentor-section,
+  .campus-about,
+  .container-benefits,
+  .join-process {
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+
+  .hero-container,
+  .about-container,
+  .campus-hero,
+  .corporate-container,
+  .placement-hero .container,
+  .contact-wrapper,
+  .success-top,
+  .advantage-section,
+  .courses-hero,
+  .course-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero,
+  .courses-hero,
+  .course-hero,
+  .placement-hero,
+  .corporate-hero,
+  .contact-hero,
+  .about-hero,
+  .campus-hero {
+    text-align: left;
+  }
+
+  .hero-right,
+  .hero-visual {
+    display: flex;
+    justify-content: center;
+  }
+
+  .hero-visual {
+    height: auto;
+  }
+
+  .floating-card {
+    position: relative;
+    inset: auto;
+    margin-top: 12px;
+  }
+
+  .featured-course {
+    grid-column: span 1;
+  }
+
+  .journey-wrapper::before,
+  .workflow-card::after {
+    display: none;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+  .stats-grid,
+  .course-grid,
+  .why-grid,
+  .review-grid,
+  .featured-grid,
+  .courses-grid,
+  .benefits-grid,
+  .program-grid,
+  .stories-grid,
+  .trust-stats,
+  .contact-info-grid,
+  .campus-stats,
+  .impact-grid,
+  .mentor-grid,
+  .mode-grid,
+  .workflow-grid,
+  .journey-wrapper {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .footer-wrapper {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .hero-container,
+  .about-container,
+  .campus-hero,
+  .corporate-container,
+  .placement-hero .container,
+  .contact-wrapper,
+  .success-top,
+  .advantage-section,
+  .courses-hero,
+  .course-hero {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stats-grid,
+  .course-grid,
+  .why-grid,
+  .review-grid,
+  .featured-grid,
+  .courses-grid,
+  .benefits-grid,
+  .program-grid,
+  .stories-grid,
+  .trust-stats,
+  .contact-info-grid,
+  .campus-stats,
+  .impact-grid,
+  .mentor-grid,
+  .mode-grid,
+  .workflow-grid,
+  .journey-wrapper {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-wrapper {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .hero,
+  .courses-hero,
+  .course-hero,
+  .placement-hero,
+  .corporate-hero,
+  .contact-hero,
+  .about-hero,
+  .campus-hero {
+    padding-top: 104px;
+    padding-bottom: 64px;
+  }
+
+  .trusted-section,
+  .popular-courses,
+  .why-section,
+  .review-section,
+  .final-cta,
+  .faq-section,
+  .featured-programs,
+  .career-programs-section,
+  .why-incrafto,
+  .placement-trust,
+  .career-programs,
+  .career-journey,
+  .success-stories,
+  .placement-cta,
+  .contact-info-section,
+  .contact-form-section,
+  .mode-section,
+  .workflow-section,
+  .advantage-section,
+  .success-section,
+  .corporate-cta,
+  .story-section,
+  .mission-section,
+  .impact-section,
+  .mentor-section,
+  .campus-about,
+  .container-benefits,
+  .join-process {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+
+  .nav-links {
+    padding: 18px;
+  }
+
+  .logo img {
+    height: 48px;
+  }
+
+  .student-btn,
+  .enquire-btn,
+  .nav-actions .student-btn,
+  .nav-actions .enquire-btn {
+    min-height: 46px;
+  }
+
+  .hero-btns > *,
+  .cta-buttons > *,
+  .corporate-btns > *,
+  .hero-buttons > *,
+  .hero-features > *,
+  .footer-whatsapp,
+  .footer-email,
+  .submit-btn,
+  .course-btn,
+  .cta-primary,
+  .cta-secondary,
+  .btn-primary,
+  .btn-outline {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero-btns,
+  .cta-buttons,
+  .corporate-btns,
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .hero-stats,
+  .companies,
+  .course-meta,
+  .course-tags,
+  .mentor-tags,
+  .footer-policy {
+    justify-content: center;
+  }
+
+  .socials {
+    justify-content: flex-start;
+    gap: 12px;
+    padding-left: 8px;
+    width: 100%;
+  }
+
+  .hero-left h1,
+  .courses-hero h1,
+  .course-hero h1,
+  .placement-hero h1,
+  .corporate-left h1,
+  .hero-content h1,
+  .about-left h1,
+  .campus-left h1 {
+    font-size: clamp(2rem, 9vw, 3.25rem);
+  }
+
+  .trusted-title,
+  .course-top h2,
+  .why-top h2,
+  .review-head h2,
+  .faq-top h2,
+  .section-heading h2,
+  .contact-form-box h2,
+  .trusted-head h2,
+  .mode-title-card h2,
+  .workflow-title h2,
+  .advantage-left h2,
+  .success-stats h2,
+  .success-stories .section-heading h2,
+  .cta-content h2,
+  .cta-left h2 {
+    font-size: clamp(1.75rem, 8vw, 2.75rem);
+  }
+
+  .floating-card {
+    display: none !important;
+  }
+
+  .course-chip {
+    max-width: 100%;
+  }
+
+  .hide-on-mobile {
+    display: none !important;
+  }
+
+  .footer {
+    padding-top: 72px;
+  }
+
+  .hero-container,
+  .about-container,
+  .campus-hero,
+  .corporate-container,
+  .placement-hero .container,
+  .contact-wrapper,
+  .success-top,
+  .advantage-section,
+  .courses-hero,
+  .course-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .stat-card {
+    padding: 20px 16px !important;
+    border-radius: 18px !important;
+    text-align: center !important;
+  }
+
+  .stat-card .icon-wrap {
+    font-size: 24px !important;
+    margin-bottom: 6px !important;
+  }
+
+  .stat-card h3 {
+    font-size: clamp(20px, 6vw, 26px) !important;
+    margin: 8px 0 4px !important;
+  }
+
+  .stat-card h4 {
+    font-size: 13px !important;
+    line-height: 1.3 !important;
+    color: #475569 !important;
+    font-weight: 600 !important;
+  }
+
+  .stat-card p {
+    display: none !important;
+  }
+
+  /* Corporate stats grid divs */
+  .stats-grid div {
+    padding: 16px 12px !important;
+    border-radius: 16px !important;
+    text-align: center !important;
+  }
+
+  .stats-grid div h3 {
+    font-size: clamp(20px, 6vw, 26px) !important;
+    margin: 4px 0 !important;
+  }
+
+  .stats-grid div p {
+    font-size: 13px !important;
+    line-height: 1.3 !important;
+    color: #475569 !important;
+    margin: 0 !important;
+  }
+
+  .course-grid,
+  .why-grid,
+  .review-grid,
+  .featured-grid,
+  .courses-grid,
+  .benefits-grid,
+  .program-grid,
+  .stories-grid,
+  .trust-stats,
+  .contact-info-grid,
+  .campus-stats,
+  .impact-grid,
+  .mentor-grid,
+  .mode-grid,
+  .workflow-grid,
+  .journey-wrapper {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .container,
+  .footer-wrapper,
+  .footer-bottom {
+    width: min(calc(100% - 24px), 1280px);
+  }
+
+  .nav-wrapper {
+    width: min(calc(100% - 16px), 1400px);
+  }
+
+  .nav-links {
+    left: 8px;
+    right: 8px;
+  }
+
+  .hero-badge,
+  .section-badge,
+  .course-badge,
+  .why-badge,
+  .review-head span,
+  .faq-badge,
+  .hero-tag,
+  .form-tag,
+  .trusted-badge,
+  .mode-title-card span,
+  .workflow-title span,
+  .section-tag,
+  .cta-badge,
+  .corporate-badge,
+  .impact-badge,
+  .story-badge,
+  .mission-tag,
+  .vision-tag {
+    font-size: 11px;
+    padding-inline: 14px;
+  }
+}
+
+.about-left h1 {
+  font-size: clamp(2.9rem, 4.2vw, 4.15rem);
+}
+
+.courses-hero h1 {
+  font-size: clamp(3rem, 4.5vw, 4.5rem);
+}
+
+@media (max-width: 992px) {
+  .about-left h1,
+  .courses-hero h1 {
+    font-size: clamp(2.4rem, 6vw, 3.5rem);
+  }
+}
+
+@media (max-width: 768px) {
+  .about-left h1,
+  .courses-hero h1 {
+    font-size: clamp(2.1rem, 8vw, 3rem);
+  }
+}
+
+@media (max-width: 480px) {
+  .about-left h1,
+  .courses-hero h1 {
+    font-size: clamp(1.9rem, 9vw, 2.5rem);
+  }
+}
+
+/* Custom mobile card grid overrides */
+@media (min-width: 480px) and (max-width: 767px) {
+  .course-grid,
+  .courses-grid,
+  .featured-grid,
+  .why-grid,
+  .benefits-grid,
+  .mentor-grid,
+  .stories-grid,
+  .program-grid,
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 16px !important;
+  }
+}

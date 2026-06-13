@@ -1,0 +1,14 @@
+RewriteEngine On
+
+# Remove trailing slash
+RewriteRule ^(.*)/$ /$1 [L,R=301]
+
+# Ignore existing files/folders
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Pages folder routing
+RewriteRule ^([a-zA-Z0-9_-]+)/?$ pages/$1.php [L]
+
+# Dynamic course slug routing
+RewriteRule ^course/([a-zA-Z0-9_-]+)/?$ pages/course.php?slug=$1 [L,QSA]

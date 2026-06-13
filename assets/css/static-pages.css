@@ -1,0 +1,122 @@
+.static-page {
+  padding: clamp(132px, 14vw, 180px) var(--page-gutter) clamp(72px, 8vw, 120px);
+  background:
+    radial-gradient(circle at 12% 18%, rgba(30, 155, 215, 0.12), transparent 22%),
+    radial-gradient(circle at 84% 76%, rgba(244, 166, 42, 0.14), transparent 22%),
+    linear-gradient(180deg, #f8fbff 0%, #ffffff 100%);
+}
+
+.static-shell {
+  width: min(100%, 1100px);
+  margin-inline: auto;
+}
+
+.static-hero {
+  padding: clamp(28px, 4vw, 44px);
+  border-radius: 32px;
+  background: linear-gradient(135deg, #071b52 0%, #103886 52%, #1e9bd7 100%);
+  color: #fff;
+  box-shadow: 0 24px 60px rgba(13, 27, 62, 0.1);
+}
+
+.static-hero__eyebrow {
+  display: inline-flex;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.static-hero h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(2.2rem, 4vw, 4rem);
+  line-height: 1.04;
+  margin-bottom: 14px;
+}
+
+.static-hero p {
+  max-width: 68ch;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.static-content {
+  margin-top: 28px;
+  display: grid;
+  gap: 18px;
+}
+
+.static-card {
+  padding: clamp(22px, 4vw, 32px);
+  border-radius: 26px;
+  background: #fff;
+  border: 1px solid rgba(15, 108, 203, 0.08);
+  box-shadow: 0 16px 40px rgba(13, 27, 62, 0.06);
+}
+
+.static-card h2,
+.static-card h3 {
+  color: var(--dark-navy);
+  margin-bottom: 12px;
+}
+
+.static-card p,
+.static-card li {
+  color: var(--text-gray);
+  line-height: 1.8;
+}
+
+.static-card ul {
+  padding-left: 20px;
+  display: grid;
+  gap: 10px;
+}
+
+.faq-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.faq-item {
+  border-radius: 22px;
+  background: #fff;
+  border: 1px solid rgba(15, 108, 203, 0.08);
+  box-shadow: 0 12px 28px rgba(13, 27, 62, 0.05);
+  overflow: hidden;
+}
+
+.faq-question {
+  width: 100%;
+  padding: 22px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border: 0;
+  background: transparent;
+  color: var(--dark-navy);
+  font-weight: 700;
+  text-align: left;
+}
+
+.faq-answer {
+  display: none;
+  padding: 0 24px 24px;
+  color: var(--text-gray);
+  line-height: 1.8;
+}
+
+.faq-item.active .faq-answer {
+  display: block;
+}
+
+@media (max-width: 640px) {
+  .static-page {
+    padding-top: 108px;
+  }
+}
